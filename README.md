@@ -254,3 +254,21 @@ including ones it doesn't control the content of. Keep the following in mind:
 ## Credits
 
 Based on [Strix](https://github.com/usestrix/strix) by OmniSecure Labs.
+
+## Citation
+
+If you use Strix Claude Code in your research or work, please cite it. GitHub's **"Cite this repository"** button (from [`CITATION.cff`](CITATION.cff)) gives APA and BibTeX, or use:
+
+```bibtex
+@software{hastings_strix_claude_code,
+  author  = {Hastings, Thomas},
+  title   = {{Strix Claude Code: AI-Powered Penetration Testing with the Claude CLI}},
+  year    = {2026},
+  version = {1.1.0},
+  url     = {https://github.com/tghastings/strix-claude-code}
+}
+```
+
+> Hastings, T. (2026). *Strix Claude Code: AI-Powered Penetration Testing with the Claude CLI* (Version 1.1.0) [Computer software]. https://github.com/tghastings/strix-claude-code
+
+Please also cite [Strix](https://github.com/usestrix/strix) by OmniSecure Labs, which this project builds on.

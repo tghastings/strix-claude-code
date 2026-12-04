@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use Strix Claude Code in your research or work, please cite it as below."
+title: "Strix Claude Code: AI-Powered Penetration Testing with the Claude CLI"
+type: software
+authors:
+  - family-names: Hastings
+    given-names: Thomas
+    affiliation: "University of Colorado Colorado Springs"
+repository-code: "https://github.com/tghastings/strix-claude-code"
+url: "https://github.com/tghastings/strix-claude-code"
+abstract: >-
+  Strix Claude Code runs autonomous penetration tests by driving the Claude CLI
+  against a Dockerized Kali Linux sandbox through an MCP server that exposes
+  terminal, Python, browser, HTTP proxy, file, and reporting tools. It is a
+  companion to Strix by OmniSecure Labs.
+keywords:
+  - penetration testing
+  - security
+  - large language models
+  - AI agents
+  - Claude
+  - Model Context Protocol
+version: 1.1.0
+date-released: "2026-08-13"
+references:
+  - type: software
+    title: "Strix"
+    authors:
+      - name: "OmniSecure Labs"
+    repository-code: "https://github.com/usestrix/strix"
